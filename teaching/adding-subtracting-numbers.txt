@@ -1,0 +1,33 @@
+Hello everyone, welcome to today's lesson. Today we're going to learn about adding and subtracting positive and negative numbers. And we're going to use a really fun analogy to make it easy to understand. We're going to think about hot cubes and cold cubes.
+
+Let's start with the big idea. In maths, every number has an opposite. Positive numbers and negative numbers are opposites. They have opposite feelings, opposite meanings. When you combine a number with its opposite, they cancel each other out completely and you get zero. This is one of the most important ideas in mathematics.
+
+To understand this, let's imagine hot cubes and cold cubes. A hot cube is like a positive number. It adds heat. A cold cube is like a negative number. It takes heat away. When you put one hot cube and one cold cube together, what happens? They cancel each other out. The hot and cold neutralise each other. You're left with nothing, zero. No hot, no cold. Just neutral.
+
+So positive 1 plus negative 1 equals zero. One hot cube plus one cold cube equals zero. They are opposites and they cancel.
+
+Now what about zero itself? Zero means no hot cubes and no cold cubes. It's completely neutral. Here's the important thing. Adding zero to anything changes nothing. If you have 5 hot cubes and you add zero, you still have 5 hot cubes. It's like adding a paired hot and cold cube together. They cancel instantly so the temperature doesn't change at all. You can add as many zero pairs as you want, a hundred hot cubes and a hundred cold cubes together, that's still zero impact.
+
+Let's talk about adding positive numbers. Adding a positive number means adding more hot cubes. If you have 3 hot cubes and you add 2 more hot cubes, you now have 5 hot cubes. That's 3 plus 2 equals 5. More heat, bigger positive number.
+
+Now here's the key point. The operation is still addition, but what are we adding? Earlier we added hot cubes. What if we add cold cubes instead? That's adding negative numbers. If you have 3 cold cubes and you add 5 more cold cubes, you now have 8 cold cubes. That's negative 3 plus negative 5 equals negative 8. See, the operation is the same, addition, we're just adding cold things instead of hot things. When you combine negatives, things get colder. The result is more negative.
+
+Now what about adding a mix? What if you have hot cubes and you add cold cubes? Let's look at two cases.
+
+First case, you have more hot than cold. If you have 5 hot cubes and you add 3 cold cubes, what happens? Three of the hot cubes pair up with the three cold cubes and cancel out. You're left with 2 hot cubes. So 5 plus negative 3 equals 2. The cold cubes cancelled out some of your heat, but you still have warmth left over.
+
+Second case, you have more cold than hot. If you have 5 hot cubes and you add 8 cold cubes, what happens? Five of the cold cubes pair up with all five hot cubes and cancel them out. But you still have 3 cold cubes left with nothing to cancel them. So 5 plus negative 8 equals negative 3. You started with heat, but you added so much cold that you've crossed zero and ended up on the cold side.
+
+Now let's look at subtracting positive numbers. Subtracting a positive number means taking away hot cubes. If you have 7 hot cubes and you take away 4, you're left with 3 hot cubes. That's 7 minus 4 equals 3.
+
+Here's where it gets really interesting. What about subtracting a negative number? Subtracting a negative means taking away cold cubes. If you remove something cold, things get warmer, right? Taking away cold is the same as adding hot. So subtracting a negative number is the same as adding a positive number. For example, 3 minus negative 2 means start with 3 hot cubes and take away 2 cold cubes. But wait, we don't have any cold cubes to take away. That's fine. Think of it this way, removing 2 cold cubes is the same as adding 2 hot cubes. So 3 minus negative 2 equals 3 plus 2 equals 5.
+
+What about subtracting a bigger number from a smaller one? Say you have 2 hot cubes and you need to take away 7. You only have 2 hot cubes. After taking those 2 away, you still need to remove 5 more. Those become 5 cold cubes. So 2 minus 7 equals negative 5. You've gone past zero into the cold side.
+
+Here are the four rules to remember. Rule one, adding a positive means adding hot cubes, things get warmer, the number gets bigger. Rule two, adding a negative means adding cold cubes, things get cooler, the number gets smaller. Rule three, subtracting a positive means removing hot cubes, things get cooler. Rule four, subtracting a negative means removing cold cubes, things get warmer, same as adding.
+
+And here's a simple trick for signs next to each other. Same signs give positive, like two hots make hot, or removing cold makes hot. Different signs give negative, like adding cold makes cold, or removing hot makes cold. Plus plus equals plus. Minus minus equals plus. Plus minus equals minus. Minus plus equals minus.
+
+Let's do one more example to tie it all together. Negative 6 minus negative 4. That means start with 6 cold cubes and take away 4 cold cubes. Taking away cold means things get warmer. Remove 4 cold cubes and you're left with 2 cold cubes. So negative 6 minus negative 4 equals negative 2.
+
+To summarise, positive and negative numbers are opposites, just like hot and cold. When opposites meet, they cancel to zero. Zero is neutral, adding it changes nothing. Use the hot and cold cube idea to visualise what's happening with any addition or subtraction problem. Practice these concepts and you'll master positive and negative numbers in no time. Great job everyone, see you in the next lesson.
