@@ -3,3 +3,12 @@ __pycache__/
 *.pyc
 output/
 *.wav
+*.mp4
+*.mp3
+*.avi
+*.mkv
+*.mov
+*.webm
+animations/media/
+teaching/*.mp4
+student/
